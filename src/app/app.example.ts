@@ -1,37 +1,28 @@
-export const ExampleComponent = `// Example Component
-import { Component } from '@angular/core';
-import { signal, WritableSignal } from 'signals';
+export const ExampleComponent = `import { Component, signal } from '@angular/core';
 import { VoiceCapture } from 'voicecapture-angular';
 
 @Component({
   selector: 'app-voicecapture-example',
   imports: [VoiceCapture],
   template: \`
-  <button (click)="openVoiceCapture()">
-    Open VoiceCapture Example
-  </button>
+    <button type="button" (click)="start.set(true)">
+      Start VoiceCapture
+    </button>
 
-  <voicecapture-angular
-    [start]="isVoiceState"
-    [clipboard]="true"
-    (voiceTranscript)="voiceTranscript($event)"
-  />
+    <voicecapture
+      [start]="start"
+      lang="en"
+      mode="fullscreen"
+      [clipboard]="true"
+      (voiceTranscript)="transcript.set($event)"
+    />
 
-  @if(voiceTextTranscript) {
-    <h2>Transcript Results</h2>
-    <p>{{ voiceTextTranscript }}</p>
-  }
-\`,
+    @if (transcript()) {
+      <p>{{ transcript() }}</p>
+    }
+  \`,
 })
 export class VoiceCaptureExampleComponent {
-  isVoiceState: WritableSignal<boolean> = signal(false);
-  voiceTextTranscript!: string;
-
-  openVoiceCapture() {
-    this.isVoiceState.set(true);
-  }
-
-  voiceTranscript(transcript: string) {
-    this.voiceTextTranscript = transcript;
-  }
+  start = signal(false);
+  transcript = signal('');
 }`;
