@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { NucleusAngularApp } from 'nucleus-angular';
 import { VoiceCaptureExample } from './example/example.component';
 
@@ -12,6 +12,7 @@ import { ExampleComponent } from './app.example';
         VoiceCaptureExample,
     ],
     templateUrl: './app.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './app.component.scss'
 })
 export class AppComponent {

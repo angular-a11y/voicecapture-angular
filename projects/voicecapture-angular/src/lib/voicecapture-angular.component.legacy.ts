@@ -8,6 +8,7 @@ import {
   WritableSignal,
   signal,
   effect,
+  ChangeDetectionStrategy
 } from '@angular/core';
 import { translates } from './voicecapture-angular.translate';
 
@@ -18,6 +19,7 @@ import { translates } from './voicecapture-angular.translate';
         './voicecapture-angular.component.scss',
         './voicecapture-angular.variables.scss',
     ],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class VoiceCaptureLegacy implements OnInit {

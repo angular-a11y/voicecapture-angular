@@ -10,6 +10,18 @@ To install `voicecapture-angular`, run the following command:
 npm install voicecapture-angular
 ```
 
+## Compatibility
+
+| voicecapture-angular | Angular |
+| --- | --- |
+| 2.x | 21.2+ / 22.x |
+| 1.x | 19.x / 20.x / 21.x |
+| 0.x | 18.x |
+
+Requires Node.js `^22.22.3 || ^24.15.0` (same as Angular 22) for development.
+
+Using an older Angular version? Install the matching major version, e.g. `npm install voicecapture-angular@1`.
+
 ## Usage Example
 
 ```typescript

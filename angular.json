@@ -96,20 +96,21 @@
     "voicecapture-angular": {
       "projectType": "library",
       "root": "projects/voicecapture-angular",
-      "sourceRoot": "projects/voicecapture-angular/src",
+      "sourceRoot": "projects/voicecapture-angular",
       "prefix": "lib",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/voicecapture-angular/ng-package.json"
+            "tsConfig": "projects/voicecapture-angular/tsconfig.lib.json",
+            "outputPath": "dist/voicecapture-angular"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/voicecapture-angular/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/voicecapture-angular/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"

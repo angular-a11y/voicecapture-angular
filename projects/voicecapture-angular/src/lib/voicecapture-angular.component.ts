@@ -9,6 +9,7 @@ import {
   WritableSignal,
   signal,
   effect,
+  ChangeDetectionStrategy
 } from '@angular/core';
 import { translates } from './voicecapture-angular.translate';
 
@@ -16,6 +17,7 @@ import { translates } from './voicecapture-angular.translate';
     selector: 'voicecapture',
     templateUrl: './voicecapture-angular.component.html',
     imports: [CommonModule],
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: [
         './voicecapture-angular.component.scss',
         './voicecapture-angular.variables.scss',

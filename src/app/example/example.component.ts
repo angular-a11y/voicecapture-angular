@@ -1,4 +1,4 @@
-import { Component, signal, WritableSignal } from '@angular/core';
+import { Component, signal, WritableSignal, ChangeDetectionStrategy } from '@angular/core';
 import { VoiceCapture } from '../../../projects/voicecapture-angular/src/public-api';
 import { FormsModule } from '@angular/forms';
 import { NucleusBox } from 'nucleus-angular';
@@ -7,6 +7,7 @@ import { NucleusBox } from 'nucleus-angular';
     selector: 'example-voicecapture',
     imports: [VoiceCapture, FormsModule, NucleusBox],
     templateUrl: './example.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './example.component.scss'
 })
 export class VoiceCaptureExample {
