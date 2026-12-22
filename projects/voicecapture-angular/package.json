@@ -1,6 +1,9 @@
 {
   "name": "voicecapture-angular",
-  "version": "1.0.2",
+  "version": "2.0.1",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "public": true,
   "author": "lucasferreiralimax (https://github.com/lucasferreiralimax)",
   "repository": {
@@ -23,11 +26,8 @@
     "ui"
   ],
   "peerDependencies": {
-    "@angular/common": ">=19.0.0 <22.0.0",
-    "@angular/core": ">=19.0.0 <22.0.0"
-  },
-  "dependencies": {
-    "tslib": "^2.3.0"
+    "@angular/common": "^21.2.0 || ^22.0.0",
+    "@angular/core": "^21.2.0 || ^22.0.0"
   },
   "sideEffects": false
 }
