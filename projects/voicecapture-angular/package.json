@@ -1,6 +1,6 @@
 {
   "name": "voicecapture-angular",
-  "version": "2.0.1",
+  "version": "2.0.0",
   "exports": {
     ".": "./src/public-api.ts"
   },
