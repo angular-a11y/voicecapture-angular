@@ -27,7 +27,7 @@ describe('AppComponent', () => {
   });
 
   it('should render main with class main', () => {
-    const mainElement = fixture.debugElement.query(By.css('main.main'));
+    const mainElement = fixture.debugElement.query(By.css('main.nucleus-main'));
     expect(mainElement).toBeTruthy();
   });
 });
